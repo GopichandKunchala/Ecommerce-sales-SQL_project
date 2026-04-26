@@ -50,9 +50,9 @@ and Power BI-ready views.
 
 ## How to Run
 1. Open MySQL Workbench
-2. Run `schema/01_create_tables.sql` first
-3. Run `data/02_insert_data.sql` to load data
+2. Run `01_create_tables.sql` first
+3. Run `02_insert_data.sql` to load data
 4. Run any query file from `queries/` folder
-5. Run `procedures/07_stored_procedures.sql` to create procedure
-6. Run `views/08_power_bi_views.sql` to create all 5 views
+5. Run `07_stored_procedures.sql` to create procedure
+6. Run `08_power_bi_views.sql` to create all 5 views
 7. Test: `CALL get_customer_summary(1);`
